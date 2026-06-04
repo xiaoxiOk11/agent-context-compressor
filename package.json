@@ -1,0 +1,39 @@
+{
+  "name": "agent-context-compressor",
+  "version": "0.1.0",
+  "description": "Compress noisy logs, terminal output, stack traces, and source snippets into compact context for AI coding agents.",
+  "type": "module",
+  "bin": {
+    "acc": "./bin/acc.js",
+    "agent-context-compressor": "./bin/acc.js"
+  },
+  "scripts": {
+    "start": "node ./bin/acc.js",
+    "test": "node --test",
+    "demo": "node ./bin/acc.js ./examples/error.log --max-lines 24"
+  },
+  "keywords": [
+    "ai-agent",
+    "context-compression",
+    "llm",
+    "developer-tools",
+    "logs",
+    "cli",
+    "mcp-ready",
+    "codex",
+    "claude-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "README.en.md",
+    "LICENSE"
+  ]
+}
